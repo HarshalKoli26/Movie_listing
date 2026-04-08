@@ -1,0 +1,85 @@
+body {
+  background-color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* Header */
+h2 {
+  font-weight: 600;
+}
+
+/* Card Styling */
+.card {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  box-shadow: none;
+  transition: none;
+}
+
+/* Remove hover zoom */
+.card:hover {
+  transform: none;
+}
+
+/* Image */
+.card img {
+  height: 160px;
+  object-fit: cover;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Title */
+.card h5 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+/* Description */
+.card p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* Button Styling */
+.btn {
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+/* Custom Button Colors */
+.btn-primary {
+  background-color: #2c3e50;
+  border: none;
+}
+
+.btn-warning {
+  background-color: #95a5a6;
+  border: none;
+  color: white;
+}
+
+.btn-danger {
+  background-color: #7f8c8d;
+  border: none;
+}
+
+/* Add Movie Button */
+button.btn-primary {
+  background-color: #2c3e50;
+  border: none;
+}
+
+/* Spacing */
+.container {
+  max-width: 1100px;
+}
+
